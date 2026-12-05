@@ -1,6 +1,6 @@
 # LaundryFlow – Sistem Manajemen Laundry
 
-LaundryFlow adalah aplikasi web sederhana untuk membantu pengelolaan operasional usaha laundry. Aplikasi ini dibuat sebagai tugas praktikum Modul 11 mata kuliah Desain dan Pemrograman Berbasis Objek (DPBO) dengan menerapkan arsitektur **Model–View–ViewModel (MVVM)** menggunakan PHP Native dan MySQL.
+LaundryFlow adalah aplikasi web sederhana untuk membantu pengelolaan operasional usaha laundry. Aplikasi ini dibuat dengan menerapkan arsitektur **Model–View–ViewModel (MVVM)** menggunakan PHP Native dan MySQL.
 
 Aplikasi menyediakan pengelolaan data layanan laundry, pelanggan, pesanan, dan pembayaran. Setiap tabel memiliki fitur **Create, Read, Update, dan Delete (CRUD)**.
 
