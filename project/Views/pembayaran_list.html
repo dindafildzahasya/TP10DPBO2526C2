@@ -1,0 +1,30 @@
+<section class="content-card">
+    <div class="section-heading">
+        <div>
+            <p class="section-kicker">KEUANGAN</p>
+            <h2>Daftar Pembayaran</h2>
+        </div>
+        <a class="button button-primary" href="?entity=pembayaran&amp;action=add"><span aria-hidden="true">＋</span> Tambah Pembayaran</a>
+    </div>
+
+    <div class="flash-message" role="status" aria-live="polite">{{MESSAGE}}</div>
+
+    <div class="table-wrap">
+        <table class="wide-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Pesanan</th>
+                    <th>Pelanggan</th>
+                    <th>Total Biaya</th>
+                    <th>Jumlah Bayar</th>
+                    <th>Metode</th>
+                    <th>Status</th>
+                    <th>Tanggal Bayar</th>
+                    <th class="action-heading">Aksi</th>
+                </tr>
+            </thead>
+            <tbody>{{ROWS}}</tbody>
+        </table>
+    </div>
+</section>

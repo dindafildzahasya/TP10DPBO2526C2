@@ -1,0 +1,35 @@
+<section class="content-card form-card">
+    <div class="form-heading">
+        <p class="section-kicker">KEUANGAN</p>
+        <h2>{{FORM_TITLE}}</h2>
+        <p class="section-description">Pilih pesanan dan masukkan informasi pembayaran.</p>
+    </div>
+
+    <div class="form-error" role="alert">{{ERROR_MESSAGE}}</div>
+
+    <form class="data-form" action="{{FORM_ACTION}}" method="POST">
+        {{ID_FIELD}}
+        <div class="form-field">
+            <label for="id_pesanan">Pesanan <span class="required-mark">*</span></label>
+            <select id="id_pesanan" name="id_pesanan" required>
+                <option value="">Pilih pesanan</option>
+                {{PESANAN_OPTIONS}}
+            </select>
+        </div>
+        <div class="form-field">
+            <label for="jumlah_bayar">Jumlah Pembayaran (Rp) <span class="required-mark">*</span></label>
+            <input id="jumlah_bayar" type="number" name="jumlah_bayar" value="{{JUMLAH_BAYAR}}" min="0" step="0.01" placeholder="Contoh: 25000" required>
+        </div>
+        <div class="form-field">
+            <label for="metode_pembayaran">Metode Pembayaran <span class="required-mark">*</span></label>
+            <select id="metode_pembayaran" name="metode_pembayaran" required>
+                {{METODE_OPTIONS}}
+            </select>
+        </div>
+        <div class="info-note"><strong>Informasi:</strong> Status pembayaran ditentukan otomatis berdasarkan jumlah pembayaran dibandingkan total biaya pesanan.</div>
+        <div class="form-actions">
+            <button class="button button-primary" type="submit">Simpan Pembayaran</button>
+            <a class="button button-secondary" href="?entity=pembayaran&amp;action=list">Batal</a>
+        </div>
+    </form>
+</section>

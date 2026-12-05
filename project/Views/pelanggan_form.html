@@ -1,0 +1,29 @@
+<section class="content-card form-card">
+    <div class="form-heading">
+        <p class="section-kicker">DATA MASTER</p>
+        <h2>{{FORM_TITLE}}</h2>
+        <p class="section-description">Masukkan identitas dan informasi kontak pelanggan.</p>
+    </div>
+
+    <div class="form-error" role="alert">{{ERROR_MESSAGE}}</div>
+
+    <form class="data-form" action="{{FORM_ACTION}}" method="POST">
+        {{ID_FIELD}}
+        <div class="form-field">
+            <label for="nama_pelanggan">Nama Pelanggan <span class="required-mark">*</span></label>
+            <input id="nama_pelanggan" type="text" name="nama_pelanggan" value="{{NAMA_PELANGGAN}}" maxlength="100" placeholder="Masukkan nama pelanggan" required>
+        </div>
+        <div class="form-field">
+            <label for="kontak">Nomor Kontak <span class="required-mark">*</span></label>
+            <input id="kontak" type="tel" name="kontak" value="{{KONTAK}}" maxlength="50" placeholder="Contoh: 081234567890" required>
+        </div>
+        <div class="form-field">
+            <label for="alamat">Alamat</label>
+            <textarea id="alamat" name="alamat" rows="4" placeholder="Masukkan alamat pelanggan">{{ALAMAT}}</textarea>
+        </div>
+        <div class="form-actions">
+            <button class="button button-primary" type="submit">Simpan Pelanggan</button>
+            <a class="button button-secondary" href="?entity=pelanggan&amp;action=list">Batal</a>
+        </div>
+    </form>
+</section>

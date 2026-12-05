@@ -1,0 +1,26 @@
+<section class="content-card">
+    <div class="section-heading">
+        <div>
+            <p class="section-kicker">DATA MASTER</p>
+            <h2>Daftar Pelanggan</h2>
+        </div>
+        <a class="button button-primary" href="?entity=pelanggan&amp;action=add"><span aria-hidden="true">＋</span> Tambah Pelanggan</a>
+    </div>
+
+    <div class="flash-message" role="status" aria-live="polite">{{MESSAGE}}</div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nama Pelanggan</th>
+                    <th>Kontak</th>
+                    <th>Alamat</th>
+                    <th class="action-heading">Aksi</th>
+                </tr>
+            </thead>
+            <tbody>{{ROWS}}</tbody>
+        </table>
+    </div>
+</section>

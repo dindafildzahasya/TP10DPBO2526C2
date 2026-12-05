@@ -1,0 +1,35 @@
+<section class="content-card form-card">
+    <div class="form-heading">
+        <p class="section-kicker">DATA MASTER</p>
+        <h2>{{FORM_TITLE}}</h2>
+        <p class="section-description">Lengkapi informasi layanan laundry di bawah ini.</p>
+    </div>
+
+    <div class="form-error" role="alert">{{ERROR_MESSAGE}}</div>
+
+    <form class="data-form" action="{{FORM_ACTION}}" method="POST">
+        {{ID_FIELD}}
+        <div class="form-field">
+            <label for="nama_layanan">Nama Layanan <span class="required-mark">*</span></label>
+            <input id="nama_layanan" type="text" name="nama_layanan" value="{{NAMA_LAYANAN}}" maxlength="100" placeholder="Contoh: Cuci Setrika" required>
+        </div>
+        <div class="form-grid">
+            <div class="form-field">
+                <label for="harga_per_kg">Harga per Kilogram (Rp) <span class="required-mark">*</span></label>
+                <input id="harga_per_kg" type="number" name="harga_per_kg" value="{{HARGA_PER_KG}}" min="0.01" step="0.01" placeholder="7000" required>
+            </div>
+            <div class="form-field">
+                <label for="estimasi_hari">Estimasi Pengerjaan (Hari) <span class="required-mark">*</span></label>
+                <input id="estimasi_hari" type="number" name="estimasi_hari" value="{{ESTIMASI_HARI}}" min="1" step="1" placeholder="2" required>
+            </div>
+        </div>
+        <div class="form-field">
+            <label for="deskripsi">Deskripsi</label>
+            <textarea id="deskripsi" name="deskripsi" rows="4" placeholder="Jelaskan layanan laundry">{{DESKRIPSI}}</textarea>
+        </div>
+        <div class="form-actions">
+            <button class="button button-primary" type="submit">Simpan Layanan</button>
+            <a class="button button-secondary" href="?entity=layanan&amp;action=list">Batal</a>
+        </div>
+    </form>
+</section>

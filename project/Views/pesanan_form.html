@@ -1,0 +1,48 @@
+<section class="content-card form-card">
+    <div class="form-heading">
+        <p class="section-kicker">OPERASIONAL</p>
+        <h2>{{FORM_TITLE}}</h2>
+        <p class="section-description">Pilih pelanggan dan layanan, kemudian masukkan detail pesanan.</p>
+    </div>
+
+    <div class="form-error" role="alert">{{ERROR_MESSAGE}}</div>
+
+    <form class="data-form" action="{{FORM_ACTION}}" method="POST">
+        {{ID_FIELD}}
+        <div class="form-field">
+            <label for="id_pelanggan">Pelanggan <span class="required-mark">*</span></label>
+            <select id="id_pelanggan" name="id_pelanggan" required>
+                <option value="">Pilih pelanggan</option>
+                {{PELANGGAN_OPTIONS}}
+            </select>
+        </div>
+        <div class="form-field">
+            <label for="id_layanan">Layanan <span class="required-mark">*</span></label>
+            <select id="id_layanan" name="id_layanan" required>
+                <option value="">Pilih layanan</option>
+                {{LAYANAN_OPTIONS}}
+            </select>
+        </div>
+        <div class="form-grid">
+            <div class="form-field">
+                <label for="berat_kg">Berat Laundry (Kg) <span class="required-mark">*</span></label>
+                <input id="berat_kg" type="number" name="berat_kg" value="{{BERAT_KG}}" min="0.01" step="0.01" placeholder="Contoh: 5" required>
+            </div>
+            <div class="form-field">
+                <label for="tanggal_selesai">Target Selesai</label>
+                <input id="tanggal_selesai" type="datetime-local" name="tanggal_selesai" value="{{TANGGAL_SELESAI}}">
+            </div>
+        </div>
+        <div class="form-field">
+            <label for="status_pesanan">Status Pesanan</label>
+            <select id="status_pesanan" name="status_pesanan">
+                {{STATUS_OPTIONS}}
+            </select>
+        </div>
+        <div class="info-note"><strong>Informasi:</strong> Total biaya dihitung otomatis oleh sistem berdasarkan berat laundry dan harga layanan per kilogram.</div>
+        <div class="form-actions">
+            <button class="button button-primary" type="submit">Simpan Pesanan</button>
+            <a class="button button-secondary" href="?entity=pesanan&amp;action=list">Batal</a>
+        </div>
+    </form>
+</section>

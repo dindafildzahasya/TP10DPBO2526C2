@@ -1,0 +1,29 @@
+<section class="content-card">
+    <div class="section-heading">
+        <div>
+            <p class="section-kicker">OPERASIONAL</p>
+            <h2>Daftar Pesanan</h2>
+        </div>
+        <a class="button button-primary" href="?entity=pesanan&amp;action=add"><span aria-hidden="true">＋</span> Tambah Pesanan</a>
+    </div>
+
+    <div class="flash-message" role="status" aria-live="polite">{{MESSAGE}}</div>
+
+    <div class="table-wrap">
+        <table class="wide-table">
+            <thead>
+                <tr>
+                    <th>Pesanan</th>
+                    <th>Pelanggan</th>
+                    <th>Layanan</th>
+                    <th>Berat</th>
+                    <th>Total Biaya</th>
+                    <th>Status</th>
+                    <th>Tanggal Masuk</th>
+                    <th class="action-heading">Aksi</th>
+                </tr>
+            </thead>
+            <tbody>{{ROWS}}</tbody>
+        </table>
+    </div>
+</section>
