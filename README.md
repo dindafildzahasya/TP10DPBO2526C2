@@ -161,4 +161,4 @@ File `project/index.php` menjadi pintu masuk aplikasi. File ini memuat konfigura
 
 ## 6. Dokumentasi
 
-[▶ Tonton Video Dokumentasi LaundryFlow](Dokumentasi/DokumentasiTP10.mp4)
+https://github.com/user-attachments/assets/e18b2e9c-42f1-4c48-9637-4ba62d59e449
