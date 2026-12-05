@@ -159,6 +159,11 @@ CSS ditulis langsung di dalam tag `<style>` pada `Views/layout.html`, sehingga t
 
 File `project/index.php` menjadi pintu masuk aplikasi. File ini memuat konfigurasi database, Model, dan ViewModel; membaca parameter `entity` dan `action`; menangani request; lalu memasukkan konten hasil ViewModel ke dalam `Views/layout.html`.
 
+<<<<<<< HEAD
 ## 6. Dokumentasi
 
 <video controls src="DokumentasiTP10.mp4" title="Title"></video>
+=======
+## 11. Dokumentasi
+
+>>>>>>> e3335f91f7543c25bfce6fd55f5d65667c84f1c2
